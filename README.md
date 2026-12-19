@@ -12,6 +12,27 @@
 
 ---
 
+## 🖼️ 在线文档站实机预览 / Live Docs Preview
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://quasarforge-boy.github.io/dev-notes/">
+        <img src="assets/preview/docs-home.jpg" alt="Dev Notes 在线文档站首页" width="100%" />
+      </a><br />
+      <sub><b>文档站总览与全文检索</b> — Docsify 侧边栏目录、实时关键词搜索与分类导航</sub>
+    </td>
+    <td width="50%">
+      <a href="https://quasarforge-boy.github.io/dev-notes/#/ai-and-agents/mcp-config-and-diagnostics-guide">
+        <img src="assets/preview/docs-article.jpg" alt="Dev Notes 工程排障笔记正文页" width="100%" />
+      </a><br />
+      <sub><b>排障手册正文页</b> — 结构化对比表格、高频故障排查清单与脱敏实战记录</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📚 笔记目录 / Table of Contents
 
 ### 1. HarmonyOS & ArkTS
