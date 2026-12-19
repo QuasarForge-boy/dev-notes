@@ -1,11 +1,11 @@
-# Dev Notes · Winters 的工程实践与排障笔记
+# Dev Notes
 
 [![Docs](https://img.shields.io/badge/Online%20Docs-GitHub%20Pages-0A59F7?style=flat-square&logo=githubpages&logoColor=white)](https://quasarforge-boy.github.io/dev-notes/)
 [![Docsify](https://img.shields.io/badge/Powered%20by-Docsify-42B983?style=flat-square)](https://docsify.js.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](LICENSE)
 
-> **Engineering notes, architecture checklists, and troubleshooting guides** from hands-on full-stack, HarmonyOS (ArkTS), AI Agent / MCP, and computer vision projects.  
-> 记录真实开发中的**架构决策、排障清单与通用工程经验**——所有内容均经抽象脱敏，聚焦可复用的方法论与一线踩坑。
+> **Field notes on HarmonyOS, AI agents, CV, and full-stack engineering.**  
+> 工程实践与排障手记——聚焦架构取舍、一线踩坑与可复用的脱敏排查清单。
 
 - 🌐 **在线文档站（推荐阅读）**：<https://quasarforge-boy.github.io/dev-notes/>
 - 👤 **GitHub 主页**：[@QuasarForge-boy](https://github.com/QuasarForge-boy)
